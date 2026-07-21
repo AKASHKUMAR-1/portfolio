@@ -182,8 +182,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    initHero();
-    initCounters();
-    initScroll();
+    try { initHero(); } catch (e) { console.error("initHero failed:", e); }
+    try { initCounters(); } catch (e) { console.error("initCounters failed:", e); }
+    try { initScroll(); } catch (e) { console.error("initScroll failed:", e); }
   });
 })();
